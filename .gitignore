@@ -1,0 +1,6 @@
+kit/
+kit.zip
+RESULTS.md
+__pycache__/
+transcripts*.tar.gz
+*.log
